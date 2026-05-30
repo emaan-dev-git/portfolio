@@ -70,4 +70,4 @@ portfolio/
 
 ---
 
-*Designed & built with ❤️ — Open to internship opportunities in 2025*
+*Designed & built with ❤️ — Open to internship opportunities in 2026*
