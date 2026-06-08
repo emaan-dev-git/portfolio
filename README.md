@@ -1,6 +1,6 @@
 # 🌐 Eman Tariq Javed — Portfolio Website
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-emantariqjaved.netlify.app-teal?style=for-the-badge&logo=netlify)](https://emantariqjaved.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-emantariq.netlify.app-teal?style=for-the-badge&logo=netlify)](https://emantariq.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eman%20Tariq-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/emaan-tariq-7b7568404/)
 [![GitHub](https://img.shields.io/badge/GitHub-emaan--dev--git-black?style=for-the-badge&logo=github)](https://github.com/emaan-dev-git)
 
@@ -12,7 +12,7 @@ Personal portfolio website of **Eman Tariq Javed** — BS Software Engineering s
 
 - 🎓 CGPA: **3.53** | 6 Semesters Completed
 - 💼 Actively seeking **Software Engineering Internship**
-- 🛠️ Full Stack Developer — Web, Mobile & AI
+- 🛠️ Full Stack Developer — Web & Mobile
 
 ---
 
@@ -23,7 +23,7 @@ Personal portfolio website of **Eman Tariq Javed** — BS Software Engineering s
 - Scroll-reveal animations on all sections
 - Infinite skills marquee ticker
 - Floating gradient orbs background
-- Fully responsive design
+- Fully responsive design (Mobile, Tablet, Desktop)
 - Clean dark luxury aesthetic
 
 ---
@@ -32,11 +32,9 @@ Personal portfolio website of **Eman Tariq Javed** — BS Software Engineering s
 
 | # | Project | Tech Stack |
 |---|---------|------------|
-| 01 | **EMRIZ — Clothing Brand Website** | React.js, Node.js, MongoDB, Express.js |
-| 02 | **University Result Management System** | Python/Django, MySQL, Bootstrap |
-| 03 | **Mobile App — Arabic → English Localization** | Flutter, Dart, i18n, RTL/LTR |
-| 04 | **AI-Powered Chatbot** | OpenAI API, Python, React.js |
-| 05 | **Smart Task & Project Manager** | React.js, Node.js, WebSockets, MongoDB |
+| 01 | **EMRIZ — Premium Fashion E-Commerce** | Next.js 15, Express.js, PostgreSQL, Prisma, Redis, Docker |
+| 02 | **Student Result Management System** | Python, Flask, SQLite, HTML/CSS, Jinja2 |
+| 03 | **Sahm App — Arabic → English Localization** | Flutter, Dart, i18n, RTL/LTR, Android |
 
 ---
 
@@ -59,12 +57,13 @@ portfolio/
 
 ## 🌍 Live Demo
 
-👉 **[emantariqjaved.netlify.app](https://emantariqjaved.netlify.app)**
+👉 **[emantariq.netlify.app](https://emantariq.netlify.app)**
 
 ---
 
 ## 📬 Contact
 
+- 📧 Email: [eman.tariq1118@gmail.com](mailto:eman.tariq1118@gmail.com)
 - 💼 LinkedIn: [Eman Tariq](https://www.linkedin.com/in/emaan-tariq-7b7568404/)
 - 🐙 GitHub: [emaan-dev-git](https://github.com/emaan-dev-git)
 
